@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= LOADING SCREEN ================= -->
+
+    <section id="loading-screen">
+
+        <div class="loader">
+
+            <div class="heart-loader"></div>
+
+            <h2>Preparing your surprise...</h2>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= WELCOME SCREEN ================= -->
+
+    <section id="welcome-screen">
+
+        <!-- Background -->
+
+        <img src="assets/images/background/bg1.jpg" class="bg">
+
+        <!-- Clouds -->
+
+        <img src="assets/images/decorations/cloud.png" class="cloud cloud1">
+
+        <img src="assets/images/decorations/cloud.png" class="cloud cloud2">
+
+        <img src="assets/images/decorations/cloud.png" class="cloud cloud3">
+
+        <!-- Floating Hearts -->
+
+        <div id="hearts"></div>
+
+        <!-- Welcome Card -->
+
+        <div class="card">
+
+            <h1>Happy Birthday ❤️</h1>
+
+            <h2>Preeti</h2>
+
+            <p>
+                I made something special just for you...
+            </p>
+
+            <button id="start-btn">
+
+                Start Surprise 🎁
+
+            </button>
+
+        </div>
+
+    </section>
+    <!-- ================= QUESTION SCREEN ================= -->
+
+<section id="question-screen" class="hidden">
+
+    <div class="question-card">
+
+        <h1>Hey Preeti ❤️</h1>
+
+        <h2>Are you ready for your birthday surprise?</h2>
+
+        <div class="buttons">
+
+            <button id="yes-btn">
+                YES 💖
+            </button>
+
+            <button id="no-btn">
+                NO 🙈
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= GIFT ROOM ================= -->
+
+<section id="gift-room" class="hidden">
+
+    <h1>Choose Your Surprise 🎁</h1>
+
+    <p>Open all the gifts one by one.</p>
+
+    <div class="gift-container">
+
+        <div class="gift" id="gift1">
+    <img src="assets/images/icons/gift.png" alt="Gift">
+    <span>Gift 1 🎁</span>
+</div>
+
+<div class="gift" id="gift2">
+    <img src="assets/images/icons/gift.png" alt="Gift">
+    <span>Gift 2 🎁</span>
+</div>
+
+<div class="gift" id="gift3">
+    <img src="assets/images/icons/gift.png" alt="Gift">
+    <span>Gift 3 🎁</span>
+</div>
+
+    </div>
+
+</section>
+<!-- ================= CAKE SCREEN ================= -->
+
+<section id="cake-screen" class="hidden">
+
+    <div class="cake-card">
+
+        <h1>🎂 Happy Birthday 🎂</h1>
+
+        <img src="assets/images/icons/cake.png" id="birthday-cake">
+
+        <p id="cake-text">Click the cake to cut it 🎂</p>
+
+        <button id="back-gifts">⬅ Back</button>
+
+    </div>
+
+</section>
+<!-- ================= TEDDY SCREEN ================= -->
+
+<section id="teddy-screen" class="hidden">
+
+    <div class="teddy-card">
+
+        <h1>🧸 A Hug For You 🧸</h1>
+
+        <img src="assets/images/icons/teddy.png" id="birthday-teddy">
+
+        <p id="teddy-text">
+            Click the teddy to get a hug ❤️
+        </p>
+
+        <button id="back-gifts-2">
+            ⬅ Back
+        </button>
+
+    </div>
+
+</section>
+<!-- ================= LETTER SCREEN ================= -->
+
+<section id="letter-screen" class="hidden">
+
+    <div class="letter-container">
+
+        <img src="assets/images/ui/envelope.png" id="envelope">
+
+        <div id="letter-paper" class="hidden">
+
+            <h1>💌 Happy Birthday 💌</h1>
+
+            <p id="letter-message"></p>
+
+            <button id="back-gifts-3">
+                ⬅ Back
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery-screen" class="hidden">
+
+    <h1>Our Beautiful Memories ❤️</h1>
+
+    <div class="gallery">
+
+        <img src="assets/images/gallery/photo1.jpg" class="photo">
+        <img src="assets/images/gallery/photo2.jpg" class="photo">
+        <img src="assets/images/gallery/photo3.jpg" class="photo">
+        <img src="assets/images/gallery/photo4.jpg" class="photo">
+        <img src="assets/images/gallery/photo5.jpg" class="photo">
+        <img src="assets/images/gallery/photo6.jpg" class="photo">
+        <img src="assets/images/gallery/photo7.jpg" class="photo">
+        <img src="assets/images/gallery/photo8.jpg" class="photo">
+
+    </div>
+
+    <button id="gallery-next">
+        Final Surprise 🎉
+    </button>
+    <!-- Fullscreen Image Viewer -->
+
+<div id="image-viewer" class="hidden">
+
+    <span id="close-image">&times;</span>
+
+    <img id="full-image" src="" alt="">
+
+</div>
+
+</section>
+<!-- ================= FINAL SCREEN ================= -->
+
+<section id="final-screen" class="hidden">
+    <div id="confetti-container"></div>
+
+    <div class="final-card">
+
+        <h1>🎉 Happy Birthday Preeti ❤️</h1>
+
+        <h2>Thank You For Visiting My Little Surprise 💖</h2>
+
+        <p id="final-message">
+
+Happy Birthday, Preeti ❤️
+
+Shayad ye sab thoda filmy laga ho...
+par socha is baar birthday wish thodi different honi chahiye. 😊
+
+Gift to sab dete hain...
+maine socha tumhare liye ek choti si duniya bana du,
+jahan har click ke saath ek nayi smile mile.
+
+Ho sakta hai ye website perfect na ho,
+lekin iske har page,
+har animation,
+aur har choti si detail
+sirf tumhare liye banayi hai.
+
+Agar is website ko dekhkar
+tum ek baar bhi smile kar do,
+to samajh lena meri saari mehnat successful ho gayi. ❤️
+
+Bas itna hi kehna hai...
+
+Apna khayal rakhna.
+Hamesha khush rehna.
+Aur kabhi apni smile mat khona...
+
+Because...
+tumhari smile bahut precious hai. ✨
+
+Once Again...
+
+🎂 Happy Birthday, Preeti! ❤️
+
+May God bless you with endless happiness,
+good health,
+aur tumhare saare dreams ek-ek karke poore ho jaayein.
+_by love from your gadha😊❤️
+
+Mission Completed Successfully. ❤️🎉
+Always keep shining. ✨
+
+</p>
+
+        <button id="restart-btn">
+            🔄 Watch Again
+        </button>
+
+    </div>
+
+</section>
+<audio id="bg-music" loop>
+    <source src="assets/music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-btn">🔇</button>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+    <!-- Background Music -->
+
+
+</body>
+
+</html>
